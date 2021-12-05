@@ -1,1 +1,1 @@
-Welcome to the ExodusToTheHeavens wiki!
+Welcome to the wiki for Exodus: To The Heavens !
